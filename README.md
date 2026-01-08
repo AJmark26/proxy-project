@@ -5,6 +5,8 @@ This project implements a forward HTTP proxy server using Java socket programmin
 The proxy accepts client TCP connections, forwards HTTP requests to destination servers, relays responses back to clients, and supports domain-based access control.
 An HTTPS CONNECT tunneling mechanism is implemented as an optional extension.
 
+Demo Video Link : https://drive.google.com/drive/folders/1WFjF5C2-5M0zuCZQToTuSSmPI0WPypfs?usp=sharing
+
 ✨ Features
 
 TCP-based client–proxy–server communication
